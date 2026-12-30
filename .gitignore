@@ -1,0 +1,10 @@
+.DS_Store
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+datasets/
+Literature/
+real/
+sga_model1.ipynb
+Final Report/First Draft*.docx

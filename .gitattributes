@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+real/*.ipynb filter=stripoutputs
+sga_model1.ipynb filter=stripoutputs
