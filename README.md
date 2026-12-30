@@ -97,4 +97,4 @@ The datasets aren't included because of their size, so generate one first:
 
 ## Data and privacy
 
-No patient data is included in this repository. Please don't commit clinical data, or notebooks with patient-level outputs.
+No patient data is included in this repository, many of the notebooks have patient data in the output cells and are hence not committed here.
