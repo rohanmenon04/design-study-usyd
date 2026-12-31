@@ -2,7 +2,7 @@
 
 Deep learning experiments that estimate stillbirth risk from the sequence of growth scans taken during a pregnancy. Built during a summer internship at the University of Sydney.
 
-> **Research prototype.** Everything in this repository uses **simulated data**. It has not been clinically validated and must not be used for medical decisions.
+> **Research prototype.** Everything in this repository uses **simulated data**. It has not been clinically validated and must not be used for medical decisions. Much of the code used specifically on real data is not included in this repo for patient confidentiality reasons.
 
 ## Overview
 
